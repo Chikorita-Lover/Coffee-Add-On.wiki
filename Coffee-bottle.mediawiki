@@ -1,0 +1,53 @@
+A '''coffee bottle''' is a unstackable drink item obtainable by brewing [[ground coffee]] into a water bottle that provides a caffeine effect.
+
+{|
+| Name
+| Coffee Bottle
+|-
+| Image
+| <img src="https://api.mcpedl.com/storage/submissions/136489/images/chikorita-lovers-coffee-addon_6.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| No
+|-
+| Restores
+| 2 hunger
+|}
+
+== Obtaining ==
+=== Brewing ===
+Coffee bottles can be obtained by brewing [[ground coffee]] into water bottles or potions. ([https://github.com/Chikorita-Lover/Coffee-Add-On/issues/1 Issue #1])
+
+=== Trading ===
+Apprentice-level cleric villagers offer to buy a piece of ground coffee and an emerald for a coffee bottle.
+
+== Usage ==
+=== Food ===
+To drink a coffee bottle, press and hold use while it is selected in the hotbar. Drinking one restores 2 hunger and 4.8 hunger saturation, and provides a caffeine-like effect. This effect is based on a <code>caffeinated</code> scoreboard objective.
+
+The caffeine-like effect causes an entity to be immune to Slowness. Phantoms are neutral towards players with the effect. If a player attacks a phantom with or without the effect, the phantom will target them.
+
+Foxes with the caffeine effect are unable to nap.
+
+The glass bottle is returned empty after the coffee bottle has been drunk.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Translation key
+|-
+| Coffee Bottle
+| bridge:coffee_bottle
+| item.bridge:coffee_bottle
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
+| Added coffee bottles.
+|}
