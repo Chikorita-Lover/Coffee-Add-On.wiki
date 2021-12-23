@@ -1,0 +1,52 @@
+'''Ground coffee''' is an item used for brewing [[Coffee bottle|coffee bottles]].
+
+{|
+| Name
+| Ground Coffee
+|-
+| Image
+| <img src="https://api.mcpedl.com/storage/submissions/136489/images/chikorita-lovers-coffee-addon_5.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|}
+
+== Obtaining ==
+=== Crafting ===
+A piece of ground coffee can be crafted from four [[Coffee bean|coffee beans]].
+
+Nine pieces of ground coffee can be crafted from a [[block of ground coffee]].
+
+== Usage ==
+=== Brewing ===
+[[Coffee bottle|Coffee bottles]] can be obtained by brewing ground coffee into water bottles or potions. ([https://github.com/Chikorita-Lover/Coffee-Add-On/issues/1 Issue #1])
+
+=== Crafting ===
+A [[block of ground coffee]] can be crafted from nine pieces of ground coffee.
+
+=== Trading ===
+Apprentice-level cleric villagers offer to buy a piece of ground coffee and an emerald for a coffee bottle.
+
+=== Material reducing ===
+A piece of ground coffee can be reduced in a material reducer to obtain eight parts carbon, 10 parts hydrogen, four parts nitrogen, and two parts oxygen. This reflects the real-world chemical formula for caffeine.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Translation key
+|-
+| Ground Coffee
+| bridge:ground_coffee
+| item.bridge:ground_coffee
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
+| Added ground coffee.
+|}
