@@ -1,0 +1,49 @@
+'''Blocks of coffee beans''' are storage blocks equivalent to nine [[Coffee bean|coffee beans]].
+
+{|
+| Name
+| Block of Coffee Beans
+|-
+| Image
+| <img src="https://api.mcpedl.com/storage/submissions/136489/images/chikorita-lovers-coffee-addon_7.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|-
+| Blast resistance
+| 0
+|-
+| Breaking time
+| 0.6
+|}
+
+== Obtaining ==
+=== Breaking ===
+A block of coffee beans can be mined successfully with any tool and takes 0.6 seconds to destroy.
+
+=== Crafting ===
+A block of coffee beans can be crafted from nine [[Coffee bean|coffee beans]].
+
+== Usage ==
+Blocks of coffee beans are decorative blocks, and can also be used as compact storage for coffee beans.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Translation key
+|-
+| Block of Coffee Beans
+| bridge:coffee_bean_block
+| tile.bridge:coffee_bean_block.name
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
+| Added blocks of coffee beans.
+|}
