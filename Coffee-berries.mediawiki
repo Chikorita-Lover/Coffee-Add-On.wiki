@@ -1,0 +1,47 @@
+'''Coffee berries''' are a food item and source of [[Coffee bean|coffee beans]] that are collected from coffee crops.
+
+{|
+| Name
+| Coffee Berries
+|-
+| Image
+| <img src="https://api.mcpedl.com/storage/submissions/136489/images/chikorita-lovers-coffee-addon_4.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|-
+| Restores
+| 2 hunger
+|}
+
+== Obtaining ==
+=== Post-generation ===
+Coffee berries can be collected from a coffee crop by using or breaking it, which yield 2–3 coffee berries in its final growth stage.
+
+== Usage ==
+=== Food ===
+To eat coffee berries, press and hold use while it is selected in the hotbar. Eating one restores 2 hunger and 0.4 hunger saturation.
+
+=== Crafting ===
+Two [[Coffee bean|coffee beans]] can be crafted from coffee berries.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Translation key
+|-
+| Coffee Berries
+| bridge:coffee_berries
+| item.bridge:coffee_berries
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
+| Added coffee berries.
+|}
