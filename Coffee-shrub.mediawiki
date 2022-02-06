@@ -1,0 +1,93 @@
+A '''coffee shrub''' is a plant that grows and produces [[coffee berries]].
+
+{|
+| Name
+| Coffee Shrub
+|-
+| Image
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_shrub.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|-
+| Blast resistance
+| 0
+|-
+| Breaking time
+| 0
+|-
+| Luminant
+| No
+|-
+| Flammable
+| Yes (30)
+|}
+
+== Obtaining ==
+=== Breaking ===
+Coffee shrubs can be mined instantly with any tool or by hand. A mature coffee shrub yields 2–3 [[coffee berries]]. On any other stage, a coffee shrub yields a coffee bean when destroyed.
+
+Destroying a coffee shrub with Silk Touch drops the shrub as an item. ([https://github.com/Chikorita-Lover/Coffee-Add-On/issues/7 Issue #7])
+
+=== Natural generation ===
+Patches of up to six coffee shrubs can be found in jungle biomes. Each chunk has a 6.25% chance of generating with a patch of coffee crops.
+
+== Usage ==
+=== Placement ===
+Planting [[coffee beans]] on a grass block, dirt, podzol, coarse dirt, or farmland creates a small coffee shrub that eventually becomes a fully grown coffee shrub. If additional add-ons are applied to the world, coffee beans can additionally be planted on any block with the <code>dirt</code> or <code>grass</code> tags.
+
+=== Growth ===
+A coffee shrub grows through four stages after it is planted. Each time it receives a random tick, it has a 50% chance of advancing to the next age value, from zero to seven. Its first growth stage is a small shrub without any flowers. It grows flowers in its second stage, and becomes a grown plant in its third and fourth growth stages. When destroyed or interacted with in its fourth growth stage, a coffee shrub drops 2–3 coffee berries. Using bone meal on it increases its age value by up to four, and at full maturity, ejects the coffee berries.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Block tags
+| Translation key
+|-
+| Coffee Shrub
+| bridge:coffee_shrub
+| plant
+| tile.bridge:coffee_shrub.name
+|}
+
+=== Block states ===
+{|
+| Name
+| Default value
+| Allowed values
+| Description
+|-
+| bridge:age
+| 0
+| 0<br>
+1<br>
+2<br>
+3<br>
+4<br>
+5<br>
+6<br>
+7<br>
+| 0, 1: Young plant<br>
+2, 3: Second growth stage<br>
+4, 5, 6: Third growth stage<br>
+7: Mature plant
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_shrub.v1.0.0.png"> Added coffee shrubs. Initially, they were named "Coffee Bean."
+|-
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.1 v1.0.1]
+| The ID has been changed from "bridge:coffee_bean" to "bridge:coffee_shrub."<br>
+"Coffee Bean" has now been renamed to "Coffee Shrub."
+|}
+
+== Trivia ==
+* Using pick block or Silk Touch on a coffee shrub returns the block instead of coffee beans. ([https://github.com/Chikorita-Lover/Coffee-Add-On/issues/7 Issue #7])
