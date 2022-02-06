@@ -1,0 +1,66 @@
+'''Coffee beans''' are a seed item that can be planted as [[Coffee shrub|coffee shrubs]] or crafted into [[ground coffee]].
+
+{|
+| Name
+| Coffee Beans
+|-
+| Image
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_beans.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|}
+
+== Obtaining ==
+=== Crafting ===
+Coffee beans can be crafted from [[coffee berries]].
+
+Nine coffee beans can be crafted from a [[block of coffee beans]].
+
+=== Trading ===
+Wandering traders can sell coffee beans for three emeralds.
+
+== Usage ==
+=== Placement ===
+Planting coffee beans on a grass block, dirt, podzol, coarse dirt, or farmland creates a small [[coffee shrub]] that eventually becomes a fully grown coffee shrub. If additional add-ons are applied to the world, coffee beans can additionally be planted on any block with the <code>dirt</code> or <code>grass</code> tags.
+
+=== Crafting ===
+A piece of [[ground coffee]] can be crafted from four coffee beans.
+
+A [[block of coffee beans]] can be crafted from nine coffee beans.
+
+=== Trading ===
+Journeyman-level farmer villagers have a 50% chance to offer to buy 18 coffee beans for an emerald.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Item tags
+| Translation key
+|-
+| Coffee Beans
+| bridge:coffee_beans
+| 
+| item.bridge:coffee_beans
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_bean.v1.0.0.png"> Added coffee beans. Initially, they were named "Coffee Bean."
+|-
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.1 v1.0.1]
+| The ID has been changed from "bridge:coffee_bean" to "bridge:coffee_beans."<br>
+"Coffee Bean" has now been renamed to "Coffee Beans."<br>
+<img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_beans.v1.0.1.png"> The texture of coffee beans has been changed.<br>
+Trading has been changed. Previously, expert-level farmer villagers bought 18 coffee beans for an emerald.<br>
+The crafting recipe of coffee beans has been changed. Previously, two coffee beans could be crafted with coffee berries.
+|}
+
+== Trivia ==
+* Planting coffee beans produces a stone sound instead of a sweet berry bush sound. ([https://github.com/Chikorita-Lover/Coffee-Add-On/issues/5 Issue #5])
