@@ -5,7 +5,7 @@ A '''coffee bottle''' is a unstackable drink item obtainable by brewing [[ground
 | Coffee Bottle
 |-
 | Image
-| <img src="https://api.mcpedl.com/storage/submissions/136489/images/chikorita-lovers-coffee-addon_6.png">
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_bottle.png">
 |-
 | Renewable
 | Yes
@@ -39,15 +39,17 @@ The glass bottle is returned empty after the coffee bottle has been drunk.
 {|
 | Name
 | Identifier
+| Item tag
 | Translation key
 |-
 | Coffee Bottle
 | bridge:coffee_bottle
+| 
 | item.bridge:coffee_bottle
 |}
 
 == History ==
 {|
 | [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
-| Added coffee bottles.
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_bottle.v1.0.0.png"> Added coffee bottles.
 |}
