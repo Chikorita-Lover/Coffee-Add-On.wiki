@@ -1,11 +1,11 @@
-'''Blocks of ground coffee''' are storage blocks equivalent to nine pieces of [[Ground coffee|ground coffee]].
+'''Blocks of ground coffee''' are storage blocks equivalent to nine pieces of [[ground coffee]].
 
 {|
 | Name
 | Block of Ground Coffee
 |-
 | Image
-| <img src="https://api.mcpedl.com/storage/submissions/136489/images/chikorita-lovers-coffee-addon_8.png">
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/ground_coffee_block.png">
 |-
 | Renewable
 | Yes
@@ -18,6 +18,12 @@
 |-
 | Breaking time
 | 0.6
+|-
+| Luminant
+| No
+|-
+| Flammable
+| No
 |}
 
 == Obtaining ==
@@ -25,7 +31,7 @@
 A block of ground coffee can be mined successfully with any tool and takes 0.6 seconds to destroy.
 
 === Crafting ===
-A block of ground coffee can be crafted from nine pieces of [[Ground coffee|ground coffee]].
+A block of ground coffee can be crafted from nine pieces of [[ground coffee]].
 
 == Usage ==
 Blocks of ground coffee are decorative blocks, and can also be used as compact storage for ground coffee.
@@ -35,15 +41,20 @@ Blocks of ground coffee are decorative blocks, and can also be used as compact s
 {|
 | Name
 | Identifier
+| Block tags
 | Translation key
 |-
 | Block of Ground Coffee
 | bridge:ground_coffee_block
+| 
 | tile.bridge:ground_coffee_block.name
 |}
 
 == History ==
 {|
 | [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
-| Added blocks of ground coffee.
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/ground_coffee_block.v1.0.0.png"> Added blocks of ground coffee.
 |}
+
+== Trivia ==
+* The block of ground coffee's texture is a recolored texture of sand.
