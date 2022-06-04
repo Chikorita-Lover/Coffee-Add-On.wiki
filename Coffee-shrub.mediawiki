@@ -82,11 +82,16 @@ A coffee shrub grows through four stages after it is planted. Each time it recei
 == History ==
 {|
 | [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.0 v1.0.0]
-| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_shrub.v1.0.0.png"> Added coffee shrubs. Initially, they were named "Coffee Bean."
+| <img src="https://github.com/Chikorita-Lover/Coffee-Add-On/blob/main/.github/WIKI_IMAGE/coffee_shrub.v1.0.0.png"> Added coffee shrubs. Initially, they were named "Coffee Bean."<br>
+Coffee shrubs were destroyed by pistons, and could not be pulled by sticky pistons.
 |-
 | [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.1 v1.0.1]
 | The ID has been changed from "bridge:coffee_bean" to "bridge:coffee_shrub."<br>
 "Coffee Bean" has now been renamed to "Coffee Shrub."
+|-
+| [https://github.com/Chikorita-Lover/Coffee-Add-On/releases/tag/v1.0.3 v1.0.3]
+| Coffee shrubs can now be pulled by pistons.<br>
+Coffee shrubs can no longer be destroyed by pistons.
 |}
 
 == Trivia ==
